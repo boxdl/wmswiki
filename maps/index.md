@@ -35,19 +35,19 @@ title: 副本图鉴
 <div class="map-card-head"><span class="tier-badge">T3</span><span class="map-card-arrow">→</span></div>
 <div class="map-card-title">教堂 · 圣光回廊</div>
 <div class="map-card-meta">6 关 · S ≤ 260 秒 · 解锁 Lv.19</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：Peng1234567 · 200 秒</div>
 </a>
 <a class="map-card" href="/maps/t4_shadow.html">
 <div class="map-card-head"><span class="tier-badge">T4</span><span class="map-card-arrow">→</span></div>
 <div class="map-card-title">暗影街 · 混沌裂隙</div>
 <div class="map-card-meta">6 关 · S ≤ 280 秒 · 解锁 Lv.26</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：ShopTester · 321 秒</div>
 </a>
 <a class="map-card" href="/maps/t5_priest.html">
 <div class="map-card-head"><span class="tier-badge">T5</span><span class="map-card-arrow">→</span></div>
 <div class="map-card-title">牧师塔 · 白烛镇</div>
 <div class="map-card-meta">6 关 · S ≤ 300 秒 · 解锁 Lv.33</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：ShopTester · 241 秒</div>
 </a>
 <a class="map-card" href="/maps/t6_mayor.html">
 <div class="map-card-head"><span class="tier-badge">T6</span><span class="map-card-arrow">→</span></div>

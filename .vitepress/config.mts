@@ -22,6 +22,10 @@ const nav = [
     "link": "/bosses"
   },
   {
+    "text": "抽奖",
+    "link": "/lottery"
+  },
+  {
     "text": "机制",
     "link": "/mechanics"
   },
