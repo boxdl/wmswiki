@@ -10,6 +10,14 @@ const nav = [
     "link": "/maps/"
   },
   {
+    "text": "装备图鉴",
+    "link": "/equipment"
+  },
+  {
+    "text": "升级路线",
+    "link": "/upgrade"
+  },
+  {
     "text": "BOSS",
     "link": "/bosses"
   },
@@ -18,12 +26,17 @@ const nav = [
     "link": "/mechanics"
   },
   {
-    "text": "速通榜",
-    "link": "/records"
-  },
-  {
-    "text": "等级榜",
-    "link": "/progress"
+    "text": "榜单",
+    "items": [
+      {
+        "text": "速通榜",
+        "link": "/records"
+      },
+      {
+        "text": "等级榜",
+        "link": "/progress"
+      }
+    ]
   },
   {
     "text": "FAQ",
@@ -42,6 +55,19 @@ const sidebar = [
         "text": "副本图鉴",
         "link": "/maps/"
       },
+      {
+        "text": "装备图鉴",
+        "link": "/equipment"
+      },
+      {
+        "text": "升级路线",
+        "link": "/upgrade"
+      }
+    ]
+  },
+  {
+    "text": "资料",
+    "items": [
       {
         "text": "BOSS 图鉴",
         "link": "/bosses"
@@ -136,7 +162,7 @@ const sidebar = [
 export default defineConfig({
   lang: 'zh-CN',
   title: 'WMS Wiki',
-  description: 'WMS 26.3 剧情副本百科：13 张副本、12 层 BOSS、机制、速通榜与等级榜',
+  description: 'WMS 26.3 剧情副本百科：副本概览、装备图鉴、升级路线、BOSS 与排行榜',
   srcExclude: ['README.md'],
   head: [['link', { rel: 'icon', href: '/favicon.svg' }]],
   themeConfig: {
