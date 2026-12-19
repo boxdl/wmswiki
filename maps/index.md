@@ -70,7 +70,7 @@ title: 副本图鉴
 <div class="map-card-title">骷髅王座 · 冥界之门</div>
 <div class="map-card-desc">王座空了，骑士还在等命令。</div>
 <div class="map-card-meta">6 关 · S ≤ 340 秒 · 解锁 Lv.49</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：Peng1234567 · 227 秒</div>
 </a>
 <a class="map-card" href="/maps/t8_undying.html">
 <div class="map-card-head"><span class="tier-badge">T8</span><span class="map-card-arrow">→</span></div>
