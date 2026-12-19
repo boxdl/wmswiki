@@ -14,7 +14,7 @@ title: 副本图鉴
 <div class="map-card-title">序章 · 灰烬旷野</div>
 <div class="map-card-desc">一切从灰烬开始 —— 火已经灭了，路还留着。</div>
 <div class="map-card-meta">6 关 · S ≤ 220 秒 · 解锁 Lv.1</div>
-<div class="map-card-rec">速通：Peng1234567 · 143 秒</div>
+<div class="map-card-rec">速通：Peng1234567 · 121 秒</div>
 </a>
 <a class="map-card" href="/maps/t0_deep.html">
 <div class="map-card-head"><span class="tier-badge">T0</span><span class="map-card-arrow">→</span></div>

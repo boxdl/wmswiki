@@ -4,11 +4,11 @@ title: 速通榜
 
 # 速通榜
 
-> 更新于 2026-12-19 15:14:53。数据来自游戏内速通记录，由定时任务自动刷新（也可手动重新生成站点）。
+> 更新于 2026-12-19 16:27:40。数据来自游戏内速通记录，由定时任务自动刷新（也可手动重新生成站点）。
 
 | 副本 | 层级 | 玩家 | 用时 | 评级 |
 | --- | --- | --- | --- | --- |
-| [序章 · 灰烬旷野](/maps/t0_ash.md) | T0 | Peng1234567 | 143 秒 | <span class="grade g-S">S</span> |
+| [序章 · 灰烬旷野](/maps/t0_ash.md) | T0 | Peng1234567 | 121 秒 | <span class="grade g-S">S</span> |
 | [序章 · 灰烬旷野 · 深处](/maps/t0_deep.md) | T0 | gaokeji555 | 527 秒 | <span class="grade g-C">C</span> |
 | [铁匠铺 · 熔岩矿洞](/maps/klc.md) | T1 | Peng1234567 | 229 秒 | <span class="grade g--">-</span> |
 | [森林 · 翠影之森](/maps/t2_forest.md) | T2 | ShopTester | 92 秒 | <span class="grade g-S">S</span> |
