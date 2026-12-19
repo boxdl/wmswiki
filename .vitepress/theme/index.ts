@@ -4,6 +4,7 @@ import EquipmentCodex from './components/EquipmentCodex.vue'
 import UpgradeRoutes from './components/UpgradeRoutes.vue'
 import McItem from './components/McItem.vue'
 import McIcon from './components/McIcon.vue'
+import DropGraph from './components/DropGraph.vue'
 
 export default {
   extends: DefaultTheme,
@@ -12,5 +13,6 @@ export default {
     app.component('UpgradeRoutes', UpgradeRoutes)
     app.component('McItem', McItem)
     app.component('McIcon', McIcon)
+    app.component('DropGraph', DropGraph)
   },
 }
