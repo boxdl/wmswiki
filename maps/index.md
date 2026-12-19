@@ -23,7 +23,7 @@ title: 副本图鉴
 <div class="map-card-head"><span class="tier-badge">T1</span><span class="map-card-arrow">→</span></div>
 <div class="map-card-title">铁匠铺 · 熔岩矿洞</div>
 <div class="map-card-meta">6 关 · 解锁 Lv.6</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：Peng1234567 · 229 秒</div>
 </a>
 <a class="map-card" href="/maps/t2_forest.html">
 <div class="map-card-head"><span class="tier-badge">T2</span><span class="map-card-arrow">→</span></div>

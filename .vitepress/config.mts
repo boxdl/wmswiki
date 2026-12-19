@@ -18,6 +18,10 @@ const nav = [
     "link": "/upgrade"
   },
   {
+    "text": "怪物",
+    "link": "/mobs"
+  },
+  {
     "text": "BOSS",
     "link": "/bosses"
   },
@@ -72,6 +76,10 @@ const sidebar = [
   {
     "text": "资料",
     "items": [
+      {
+        "text": "怪物图鉴",
+        "link": "/mobs"
+      },
       {
         "text": "BOSS 图鉴",
         "link": "/bosses"
@@ -166,7 +174,7 @@ const sidebar = [
 export default defineConfig({
   lang: 'zh-CN',
   title: 'WMS Wiki',
-  description: 'WMS 26.3 剧情副本百科：副本概览、装备图鉴、升级路线、BOSS 与排行榜',
+  description: 'WMS 26.3 剧情副本百科：副本概览、装备图鉴、升级路线、怪物与 BOSS 图鉴、掉落概率与排行榜',
   srcExclude: ['README.md'],
   head: [['link', { rel: 'icon', href: '/favicon.svg' }]],
   themeConfig: {

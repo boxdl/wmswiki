@@ -28,12 +28,16 @@ features:
     details: T0→T11 层级锻造、铁匠之刃四段链、特殊锻造与骷髅王亡灵壁垒/亡灵复仇双路线。
     link: /upgrade
     linkText: 查看路线
+  - title: 怪物图鉴
+    details: 小怪、精英与 BOSS 的生命、伤害、护甲，以及完整掉落物清单与掉落概率。
+    link: /mobs
+    linkText: 查看怪物
   - title: BOSS 图鉴
-    details: 12 层 BOSS 的生命、基础伤害与所属副本，不剧透技能细节。
+    details: 12 层 BOSS 的生命、基础伤害、护甲、技能类型与掉落概率。
     link: /bosses
     linkText: 查看 BOSS
   - title: 机制与 FAQ
-    details: 进本、评级、队伍、隐藏内容与 1.8.9 兼容说明。
+    details: 进本、评级、队伍、隐藏内容与 1.26.3 兼容说明。
     link: /mechanics
     linkText: 查看说明
   - title: 排行榜
@@ -61,7 +65,7 @@ features:
 <div class="map-card-head"><span class="tier-badge">T1</span><span class="map-card-arrow">→</span></div>
 <div class="map-card-title">铁匠铺 · 熔岩矿洞</div>
 <div class="map-card-meta">6 关 · 解锁 Lv.6</div>
-<div class="map-card-rec">速通：暂无纪录</div>
+<div class="map-card-rec">速通：Peng1234567 · 229 秒</div>
 </a>
 <a class="map-card" href="/maps/t2_forest.html">
 <div class="map-card-head"><span class="tier-badge">T2</span><span class="map-card-arrow">→</span></div>
