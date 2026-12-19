@@ -4,7 +4,9 @@ title: 副本图鉴
 
 # 副本图鉴
 
-共 13 张地图，覆盖 T0~T11。点击卡片查看层阶、关卡数、S 基准与入场条件；逐关内容与隐藏内容不在 Wiki 剧透。
+共 13 张地图，覆盖 T0~T11。点击卡片查看背景故事、区域志、BOSS、怪物、材料与套装；逐关内容与隐藏内容不在 Wiki 剧透。
+
+> 想先看整条世界观？从[十二层故事线](/storyline)开始；想快速找材料？直接看[材料速查](/materials)。
 
 <div class="map-grid">
 <a class="map-card" href="/maps/t0_ash.html">

@@ -16,6 +16,15 @@ title: "铁匠铺 · 熔岩矿洞"
 
 熔岩矿洞的怪物大多与火和铁有关：被炉渣烫出硬壳的魔物、守着矿道的铜甲卫兵，还有那位把整个工坊当成自己锻炉的「熔炉之主」。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">地火铁砧</div><div class="atlas-text">嵌在熔岩边的老铁砧，表面被锤了无数道浅坑，摸上去还是温的。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">熔炉工匠</div><div class="atlas-text">他们相信铁有记性，淬火时听见的声响，就是铁在答应你。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">炉心不熄</div><div class="atlas-text">矿洞最深处的火从没有人添过柴，却一直烧着。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">上一任的锤印</div><div class="atlas-text">铁砧角落留着一个被磨得发亮的锤印，比周围都深。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：熔炉 · 矿洞 · 铁匠铺
@@ -24,6 +33,7 @@ title: "铁匠铺 · 熔岩矿洞"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[序章 · 灰烬旷野 · 深处](/maps/t0_deep.md)
 - **下一站**：[森林 · 翠影之森](/maps/t2_forest.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -72,7 +82,7 @@ title: "铁匠铺 · 熔岩矿洞"
 
 ## 本层专属材料
 
-本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)。
+本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)，全层级材料可查[材料速查](/materials)。
 
 ## 本层装备 · 熔岩铸工
 
@@ -90,7 +100,14 @@ title: "铁匠铺 · 熔岩矿洞"
 | 靴子 | 熔岩铸工靴子 | 护甲 +7 · 韧性 +1 · 攻击 +5 |
 | 武器 | 熔渣战锤 | 攻击 +5 · 攻速 +1.6 |
 
+### 套装志 · T1
+
+熔炉矿洞的地火与铁砧给了这套装备最初的形状。护甲厚实、沉重，接缝里像藏着还没散尽的炉温；穿上它，连脚步都会带上铁器的回响。
+
+> 完整套装列表与各层套装志见[套装志 · T1](/sets#t1)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T1](/mobs#t1) · [BOSS 图鉴](/bosses#T1)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T1](/mobs#t1) · [BOSS 图鉴](/bosses#T1) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

@@ -16,6 +16,15 @@ title: "教堂 · 圣光回廊"
 
 这里的一切都维持着体面的秩序，除了议事厅深处那位混沌魔导师 —— 他胸前的牧首圣印仍然发光，却照不亮他身后的影子。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">碎彩窗</div><div class="atlas-text">高窗上的圣像已经缺了几块，日光透进来落在石砖上，颜色依旧很亮。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">低语信徒</div><div class="atlas-text">他们照常诵经、照常点灯，只是从不抬头看穹顶。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">祷文多了一页</div><div class="atlas-text">老抄经人说，圣典里夹着一页不属于任何版本的祷文。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">褪色的牧首印</div><div class="atlas-text">印面还留着圣徽，边缘却像被什么冷东西啃过。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：彩窗 · 圣典 · 朝圣
@@ -25,6 +34,7 @@ title: "教堂 · 圣光回廊"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[森林 · 翠影之森](/maps/t2_forest.md)
 - **下一站**：[暗影街 · 混沌裂隙](/maps/t4_shadow.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -88,7 +98,7 @@ title: "教堂 · 圣光回廊"
 | 圣典精华 | 精炼品 | 熔炉工坊合成 | 碎屑、余烬与经页凝成的圣典精华 |
 | 牧首圣印 | 核心 | 本层 BOSS 必掉 | 混沌魔导师胸前的不灭圣印 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T3](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 圣光信徒
 
@@ -106,7 +116,14 @@ title: "教堂 · 圣光回廊"
 | 靴子 | 圣光信徒靴子 | 护甲 +12 · 韧性 +5 · 攻击 +8 |
 | 武器 | 圣典之剑 | 攻击 +18 · 攻速 +1.6 |
 
+### 套装志 · T3
+
+教堂的彩窗碎光与圣典残页被锻进了这套信徒装备。甲面干净得像刚做完祷告，只有在背光处，才看得见一缕怎么也擦不掉的阴影。
+
+> 完整套装列表与各层套装志见[套装志 · T3](/sets#t3)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T3](/mobs#t3) · [BOSS 图鉴](/bosses#T3)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T3](/mobs#t3) · [BOSS 图鉴](/bosses#T3) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

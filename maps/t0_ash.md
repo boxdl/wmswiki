@@ -16,6 +16,15 @@ title: "序章 · 灰烬旷野"
 
 对刚踏上旅途的人来说，灰烬旷野不温柔，却足够诚实：每一只拦路的怪、每一件捡到的旧物，都在告诉你十二层深渊的路该怎么走。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">村口焦碑</div><div class="atlas-text">半埋在灰里的石碑，字迹被烟熏得只剩几个笔画，仍看得出旧村的名字。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">拾灰人</div><div class="atlas-text">背着竹篓在余烬里翻找还能用的铁片与炭块，很少抬头，也不太说话。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">风会认路</div><div class="atlas-text">老矿工说灰烬旷野的风从不乱吹，顺着风走总能找到下一条路。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">没凉透的炭火</div><div class="atlas-text">树桩底下偶尔还透着暗红，像那场火只是睡着了，并没有真正熄灭。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：焦土 · 余烬 · 序章
@@ -24,6 +33,7 @@ title: "序章 · 灰烬旷野"
 - **S 评级基准**：220 秒
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **下一站**：[序章 · 灰烬旷野 · 深处](/maps/t0_deep.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -72,7 +82,7 @@ title: "序章 · 灰烬旷野"
 
 ## 本层专属材料
 
-本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)。
+本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)，全层级材料可查[材料速查](/materials)。
 
 ## 本层装备 · 灰烬行者
 
@@ -90,7 +100,14 @@ title: "序章 · 灰烬旷野"
 | 靴子 | 灰烬行者靴子 | 护甲 +4 · 攻击 +3 |
 | 武器 | 灰烬短刃 | 攻击 +2 · 攻速 +1.6 |
 
+### 套装志 · T0
+
+第一套真正属于冒险者的行装。铁料是从灰烬里捡回来的旧物，锤痕没有磨平，边角还留着被火燎过的痕迹。它不华丽，却把「从灰烬出发」这件事穿在了身上。
+
+> 完整套装列表与各层套装志见[套装志 · T0](/sets#t0)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T0](/mobs#t0) · [BOSS 图鉴](/bosses#T0)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T0](/mobs#t0) · [BOSS 图鉴](/bosses#T0) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

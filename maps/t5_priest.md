@@ -16,6 +16,15 @@ title: "牧师塔 · 白烛镇"
 
 牧师守着白烛塔已经很久了。他说话很轻，步子很慢，但每当你走近那圈烛光，周围的温度都会一点点沉下来。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">白烛长阶</div><div class="atlas-text">通往牧师塔的石阶两侧摆满蜡烛，烛泪一层层凝在台阶边。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">守烛人</div><div class="atlas-text">每天黄昏逐一点亮镇上的烛台，从不让人碰倒任何一支。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">烛灭之夜</div><div class="atlas-text">镇志里夹着一页被撕去大半的记录，只留下“那一夜没有点灯”。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">圣灰罐</div><div class="atlas-text">小陶罐里装着灰白的香灰，闻起来有一点冷。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：白烛 · 牧师塔 · 祷言
@@ -25,6 +34,7 @@ title: "牧师塔 · 白烛镇"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[暗影街 · 混沌裂隙](/maps/t4_shadow.md)
 - **下一站**：[镇长府 · 深渊回廊](/maps/t6_mayor.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "牧师塔 · 白烛镇"
 | 烛魂精华 | 精炼品 | 熔炉工坊合成 | 蜡泪、圣灰与祷文凝成的烛魂精华 |
 | 白烛圣印 | 核心 | 本层 BOSS 必掉 | 牧师塔深处不灭的白烛圣印 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T5](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 白烛信徒
 
@@ -105,7 +115,14 @@ title: "牧师塔 · 白烛镇"
 | 靴子 | 白烛信徒靴子 | 护甲 +17 · 韧性 +8 · 攻击 +13 |
 | 武器 | 白烛法杖 | 攻击 +48 · 攻速 +1.6 |
 
+### 套装志 · T5
+
+白烛镇的烛泪与圣灰凝成这套信徒甲胄。它泛着微弱而安静的光，夜里远远看过去，像一支会移动的白烛 —— 只是没人说得清，它照亮的究竟是路还是别的什么。
+
+> 完整套装列表与各层套装志见[套装志 · T5](/sets#t5)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T5](/mobs#t5) · [BOSS 图鉴](/bosses#T5)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T5](/mobs#t5) · [BOSS 图鉴](/bosses#T5) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

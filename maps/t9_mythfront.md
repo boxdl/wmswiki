@@ -16,6 +16,15 @@ title: "神话前线 · 龙脊"
 
 远古巨龙盘踞在龙脊最高处，胸口那颗神话龙心仍在缓慢跳动。它不关心谁赢得了从前的战争，只关心又一个闯入者是否值得它睁开眼。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">龙脊</div><div class="atlas-text">巨大的龙骨横亘在山脊上，骨缝间还夹着没有冷却的天火余烬。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">堕落天使</div><div class="atlas-text">收拢残羽立在风里，像是在等一场早已结束的战争吹响号角。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">龙心未停</div><div class="atlas-text">山巅偶尔传来低沉的搏动声，据说那是神话龙心还在跳。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">龙鳞碎片</div><div class="atlas-text">边缘锋利，握在手里还带着一丝不属于这个季节的温热。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：龙脊 · 神话 · 天火
@@ -25,6 +34,7 @@ title: "神话前线 · 龙脊"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[亡者之地 · 不朽王座](/maps/t8_undying.md)
 - **下一站**：[神域 · 诸神黄昏](/maps/t10_divine.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -88,7 +98,7 @@ title: "神话前线 · 龙脊"
 | 龙血精华 | 精炼品 | 熔炉工坊合成 | 鳞屑、灵光与天火凝成的龙血精华 |
 | 神话龙心 | 核心 | 本层 BOSS 必掉 | 远古巨龙胸腔里仍在跳动的心脏 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T9](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 神话远征
 
@@ -106,7 +116,14 @@ title: "神话前线 · 龙脊"
 | 靴子 | 神话远征靴子 | 护甲 +32 · 韧性 +14 · 攻击 +28 |
 | 武器 | 龙脊长枪 | 攻击 +285 · 攻速 +1.6 |
 
+### 套装志 · T9
+
+龙脊上的龙鳞碎屑与神话遗物铸成了这套远征装备。它厚重、滚烫，像从史诗战场里直接捡回来的战利品，连风都能听见上面残留的天火声。
+
+> 完整套装列表与各层套装志见[套装志 · T9](/sets#t9)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T9](/mobs#t9) · [BOSS 图鉴](/bosses#T9)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T9](/mobs#t9) · [BOSS 图鉴](/bosses#T9) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

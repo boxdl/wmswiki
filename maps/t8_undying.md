@@ -16,6 +16,15 @@ title: "亡者之地 · 不朽王座"
 
 黑暗领主坐在不朽王座上，王座周围的白骨尘常年不散。他早已忘记了生前的事，只记得一件事：任何踏进此地的人，都应该留下来陪他。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">不朽王座</div><div class="atlas-text">白骨尘常年不散，王座周围安静得连风都绕道走。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">幽魂</div><div class="atlas-text">披着半透明纱衣的亡者，不攻击时只是静静望着远方。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">向死神的请求</div><div class="atlas-text">有人说这里的领主曾求过不朽，死神答应了，却没告诉他代价。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">白骨尘</div><div class="atlas-text">轻轻一碰就散，过一会儿又在原地堆回原来的形状。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：亡者之地 · 白昼无光 · 不朽
@@ -25,6 +34,7 @@ title: "亡者之地 · 不朽王座"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[骷髅王座 · 冥界之门](/maps/t7_skeletonking.md)
 - **下一站**：[神话前线 · 龙脊](/maps/t9_mythfront.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "亡者之地 · 不朽王座"
 | 不朽精华 | 精炼品 | 熔炉工坊合成 | 骨尘、腐晶与幽纱凝成的不朽精华 |
 | 亡者权杖 | 核心 | 本层 BOSS 必掉 | 不朽王座上的亡者权杖 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T8](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 不朽亡者
 
@@ -105,7 +115,14 @@ title: "亡者之地 · 不朽王座"
 | 靴子 | 不朽亡者靴子 | 护甲 +28 · 韧性 +13 · 攻击 +24 |
 | 武器 | 不朽之刃 | 攻击 +180 · 攻速 +1.6 |
 
+### 套装志 · T8
+
+不朽亡者把白骨尘与幽魂纱织进这套装备，让它停在生与死的缝隙里。它并不赐予真正的不朽，只是提醒每一个穿戴者：能够安息，本身就是一种慈悲。
+
+> 完整套装列表与各层套装志见[套装志 · T8](/sets#t8)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T8](/mobs#t8) · [BOSS 图鉴](/bosses#T8)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T8](/mobs#t8) · [BOSS 图鉴](/bosses#T8) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

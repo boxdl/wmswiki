@@ -16,6 +16,15 @@ title: "森林 · 翠影之森"
 
 传说森林中央的蜂巢女王已经活了很多年。她很少离开巢室，但整个森林的蜂群都听命于她；她体内凝出的王浆，则是这一层最珍贵的材料。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">古树蜂巢</div><div class="atlas-text">挂在巨型古树间的蜂巢，大小不一，远远就能听见整齐的嗡鸣。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">采蜜者</div><div class="atlas-text">披着蜜蜡色的轻甲，走路几乎没有声音，只在蜂群躁动时才出现。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">甜味是警告</div><div class="atlas-text">林子里越浓的甜香，往往意味着离蜂巢越近。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">凝固的树液</div><div class="atlas-text">藏在树皮裂缝里的琥珀色结晶，里面偶尔封着一片旧叶子。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：密林 · 蜂巢 · 采蜜者
@@ -25,6 +34,7 @@ title: "森林 · 翠影之森"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[铁匠铺 · 熔岩矿洞](/maps/klc.md)
 - **下一站**：[教堂 · 圣光回廊](/maps/t3_church.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "森林 · 翠影之森"
 | 蜂巢精华 | 精炼品 | 熔炉工坊合成 | 蜜蜡、毒针与树液凝成的蜂巢精华 |
 | 蜂王浆 | 核心 | 本层 BOSS 必掉 | 蜂巢女王体内凝聚的王浆 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T2](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 采蜜者
 
@@ -105,7 +115,14 @@ title: "森林 · 翠影之森"
 | 靴子 | 采蜜者靴子 | 护甲 +9 · 韧性 +3 · 攻击 +6 |
 | 武器 | 蜂蜡镰刀 | 攻击 +10 · 攻速 +1.6 |
 
+### 套装志 · T2
+
+采蜜者把蜂巢的蜜蜡、毒针与树液都用进了这套轻甲。它不像金属那样冷硬，却带着蜂群特有的危险气息 —— 甜美、轻盈，靠近了才知道每一处都藏着刺。
+
+> 完整套装列表与各层套装志见[套装志 · T2](/sets#t2)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T2](/mobs#t2) · [BOSS 图鉴](/bosses#T2)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T2](/mobs#t2) · [BOSS 图鉴](/bosses#T2) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

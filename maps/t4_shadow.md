@@ -16,6 +16,15 @@ title: "暗影街 · 混沌裂隙"
 
 暗影领主盘踞在裂隙最深处，胸腔里跳动的核心把周围的影子都拉得很长。传闻只要它还亮着，混沌裂隙就不会真正闭合。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">裂隙边缘</div><div class="atlas-text">一道悬在街巷尽头的紫色裂口，靠近时能听见自己的脚步被折成两截。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">暗影信徒</div><div class="atlas-text">总在废墟背光处站着，像在等一个早该到来的信号。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">街会拐弯</div><div class="atlas-text">同一段路白天走过和夜里走过，门牌常常对不上。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">混沌晶体</div><div class="atlas-text">从裂隙里带出的碎晶，握久了会觉得掌心发凉。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：暗影街 · 裂隙 · 混沌
@@ -25,6 +34,7 @@ title: "暗影街 · 混沌裂隙"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[教堂 · 圣光回廊](/maps/t3_church.md)
 - **下一站**：[牧师塔 · 白烛镇](/maps/t5_priest.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "暗影街 · 混沌裂隙"
 | 夜幕精华 | 精炼品 | 熔炉工坊合成 | 残片与虚空凝晶凝成的夜幕精华 |
 | 暗影之核 | 核心 | 本层 BOSS 必掉 | 暗影领主胸腔里跳动的核心 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T4](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 暗影行者
 
@@ -105,7 +115,14 @@ title: "暗影街 · 混沌裂隙"
 | 靴子 | 暗影行者靴子 | 护甲 +14 · 韧性 +6 · 攻击 +10 |
 | 武器 | 裂隙之刃 | 攻击 +30 · 攻速 +1.6 |
 
+### 套装志 · T4
+
+用裂隙里带出的晶体与暗影织物拼成，边缘像碎玻璃一样折射光线。它让人走路都轻了几分，仿佛每一步都能从现实的缝里滑过去。
+
+> 完整套装列表与各层套装志见[套装志 · T4](/sets#t4)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T4](/mobs#t4) · [BOSS 图鉴](/bosses#T4)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T4](/mobs#t4) · [BOSS 图鉴](/bosses#T4) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

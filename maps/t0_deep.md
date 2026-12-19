@@ -16,6 +16,15 @@ title: "序章 · 灰烬旷野 · 深处"
 
 「深处」与地表同属序章，却更适合已经熟悉战斗节奏的冒险者。它不会替你指路 —— 只会用更密的余烬和更沉的脚步提醒你：再往下，就是真正的熔炉。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">旧矿道竖井</div><div class="atlas-text">木梯早已朽坏，井壁却还留着矿灯熏出的黑痕，往下能听见很轻的风声。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">守火种的人</div><div class="atlas-text">传说有人常年守在深处，只为看住最后一点不肯灭的火。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">刻痕会变</div><div class="atlas-text">矿工刻在岩壁上的记号白天和夜里数起来不一样，没人说得清原因。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">矿灯残壳</div><div class="atlas-text">锈得只剩半圈的灯壳，摇一摇，里面还有细碎的炭渣在响。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：地底 · 余温 · 旧火种
@@ -25,6 +34,7 @@ title: "序章 · 灰烬旷野 · 深处"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[序章 · 灰烬旷野](/maps/t0_ash.md)
 - **下一站**：[铁匠铺 · 熔岩矿洞](/maps/klc.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -73,7 +83,7 @@ title: "序章 · 灰烬旷野 · 深处"
 
 ## 本层专属材料
 
-本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)。
+本层没有独立的层级专属材料，锻造以原版材料为主；具体配方与材料清单见[装备图鉴](/equipment)，全层级材料可查[材料速查](/materials)。
 
 ## 本层装备 · 灰烬行者
 
@@ -91,7 +101,14 @@ title: "序章 · 灰烬旷野 · 深处"
 | 靴子 | 灰烬行者靴子 | 护甲 +4 · 攻击 +3 |
 | 武器 | 灰烬短刃 | 攻击 +2 · 攻速 +1.6 |
 
+### 套装志 · T0
+
+第一套真正属于冒险者的行装。铁料是从灰烬里捡回来的旧物，锤痕没有磨平，边角还留着被火燎过的痕迹。它不华丽，却把「从灰烬出发」这件事穿在了身上。
+
+> 完整套装列表与各层套装志见[套装志 · T0](/sets#t0)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T0](/mobs#t0) · [BOSS 图鉴](/bosses#T0)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T0](/mobs#t0) · [BOSS 图鉴](/bosses#T0) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

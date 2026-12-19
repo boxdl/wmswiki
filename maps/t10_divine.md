@@ -16,6 +16,15 @@ title: "神域 · 诸神黄昏"
 
 诸神黄昏并不是一场突然降临的灾难。它更像一场拖了太久的落幕：神座一个接一个空下去，最后只剩下那位守在天穹尽头的存在，等待有人来把这场黄昏看完。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">黄昏神殿</div><div class="atlas-text">云层被染成熔金与暗紫，神座在斜阳里一座接一座空下去。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">雷神侍从</div><div class="atlas-text">仍在殿前值守，雷光落在他们脚边，却照不亮空掉的神座。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">最后一次注视</div><div class="atlas-text">有人说雷罚结晶悬在半空，是在替诸神看完最后一眼。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">神辉碎片</div><div class="atlas-text">碎片落地很久仍不熄灭，靠近时能听见极轻的嗡鸣。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：神域 · 黄昏 · 雷罚
@@ -25,6 +34,7 @@ title: "神域 · 诸神黄昏"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[神话前线 · 龙脊](/maps/t9_mythfront.md)
 - **下一站**：[终末 · 虚渊王座](/maps/t11_endgame.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -88,7 +98,7 @@ title: "神域 · 诸神黄昏"
 | 黄昏精华 | 精炼品 | 熔炉工坊合成 | 神辉、雷罚与残羽凝成的黄昏精华 |
 | 黄昏圣核 | 核心 | 本层 BOSS 必掉 | 诸神黄昏中仍未熄灭的圣核 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T10](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 黄昏圣骑
 
@@ -106,7 +116,14 @@ title: "神域 · 诸神黄昏"
 | 靴子 | 黄昏圣骑靴子 | 护甲 +36 · 韧性 +16 · 攻击 +33 |
 | 武器 | 黄昏圣剑 | 攻击 +450 · 攻速 +1.6 |
 
+### 套装志 · T10
+
+神域黄昏的余晖被收进甲面，雷罚结晶嵌在肩甲边缘。圣光不再刺眼，只剩一层将熄未熄的暖金，像诸神在看守最后一场日落。
+
+> 完整套装列表与各层套装志见[套装志 · T10](/sets#t10)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T10](/mobs#t10) · [BOSS 图鉴](/bosses#T10)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T10](/mobs#t10) · [BOSS 图鉴](/bosses#T10) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { wikiData } from '../wiki-data.js'
 
 const props = defineProps({
@@ -50,10 +50,20 @@ const activeTier = ref(fixedTier.value != null ? fixedTier.value : 0)
 watch(fixedTier, (v) => { if (v != null) activeTier.value = v })
 
 const kindFilter = ref('全部')
+const catFilter = ref('全部')
 const query = ref('')
 const hoverKey = ref('')
 const pinnedKey = ref('')
+const viewMode = ref('graph')
 const kindOptions = ['全部', '小怪', '精英', 'BOSS']
+const catOptions = ['全部', '材料', '装备', '原版']
+
+onMounted(() => {
+  if (typeof window !== 'undefined' && window.matchMedia &&
+      window.matchMedia('(max-width: 720px)').matches) {
+    viewMode.value = 'table'
+  }
+})
 
 const tierData = computed(() => {
   return tiers.value.find((t) => t.tier === activeTier.value) || tiers.value[0] || { mobs: [] }
@@ -73,9 +83,6 @@ function buildView(mobs) {
     }
   }
   items.sort((a, b) => b.maxChance - a.maxChance || a.name.localeCompare(b.name, 'zh'))
-  const itemIndex = {}
-  items.forEach((it, i) => { itemIndex[it.id] = i })
-  mobs.forEach((m, i) => { m.row = i })
   const edges = []
   for (const m of mobs) {
     const n = m.drops.length
@@ -84,6 +91,7 @@ function buildView(mobs) {
         mobKey: 'mob:' + m.idx,
         itemKey: 'item:' + d.id,
         mobName: m.name,
+        mobKind: m.kind,
         itemId: d.id,
         amount: d.amount,
         chance: d.chance,
@@ -108,16 +116,22 @@ const view = computed(() => {
     mobs = mobs.filter((m) => m.kind === kindFilter.value)
   }
   const q = query.value.trim().toLowerCase()
-  if (q) {
-    const out = []
-    for (const m of mobs) {
-      const nameHit = m.name.toLowerCase().includes(q)
-      const drops = nameHit ? m.drops : m.drops.filter((d) => d.name.toLowerCase().includes(q))
-      if (nameHit || drops.length) out.push({ ...m, drops })
+  const out = []
+  for (const m of mobs) {
+    const nameHit = q && m.name.toLowerCase().includes(q)
+    let drops = m.drops
+    if (q && !nameHit) {
+      drops = drops.filter((d) => d.name.toLowerCase().includes(q) || String(d.id).toLowerCase().includes(q))
     }
-    mobs = out
+    if (catFilter.value !== '全部') {
+      drops = drops.filter((d) => d.cat === catFilter.value)
+    }
+    if ((q && !nameHit && !drops.length) || (catFilter.value !== '全部' && !drops.length)) {
+      continue
+    }
+    out.push({ ...m, drops })
   }
-  return buildView(mobs)
+  return buildView(out)
 })
 
 const geometry = computed(() => {
@@ -164,20 +178,22 @@ const geometry = computed(() => {
     const y2 = it.y + it.h / 2
     const dx = (x2 - x1) * 0.5
     const d = `M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${(x1 + dx).toFixed(1)} ${y1.toFixed(1)}, ${(x2 - dx).toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}`
+    const isBoss = mn.kind === 'BOSS'
     return {
       ...e,
       d,
       lx: x1 + (x2 - x1) * 0.52,
       ly: y1 + (y2 - y1) * 0.52,
       cls: chanceClass(e.chance),
-      sw: strokeWidth(e.chance),
+      isBoss,
+      sw: strokeWidth(e.chance) + (isBoss ? 0.9 : 0),
     }
   }).filter(Boolean)
   const height = Math.max(TOP + mobNodes.length * MON_ROW, TOP + itemNodes.length * ITEM_ROW) + 14
   return { W, TOP, height, mobNodes, itemNodes, edges, LEFT_X, RIGHT_X, MON_W, MON_H, ITEM_W, ITEM_H }
 })
 
-watch([kindFilter, query], () => {
+watch([kindFilter, catFilter, query, activeTier], () => {
   pinnedKey.value = ''
   hoverKey.value = ''
 })
@@ -248,11 +264,32 @@ function selectTier(t) {
   hoverKey.value = ''
   query.value = ''
   kindFilter.value = '全部'
+  catFilter.value = '全部'
+}
+
+function onlyBoss() {
+  kindFilter.value = 'BOSS'
+  catFilter.value = '全部'
+  query.value = ''
+}
+
+function onlyMaterials() {
+  kindFilter.value = '全部'
+  catFilter.value = '材料'
+  query.value = ''
+}
+
+function resetFilters() {
+  kindFilter.value = '全部'
+  catFilter.value = '全部'
+  query.value = ''
+  pinnedKey.value = ''
+  hoverKey.value = ''
 }
 </script>
 
 <template>
-  <div class="dg-wrap">
+  <div class="dg-wrap" :class="'dg-mode-' + viewMode">
     <div class="dg-toolbar">
       <div v-if="fixedTier == null" class="dg-chips" role="tablist" aria-label="选择层级">
         <button
@@ -286,6 +323,39 @@ function selectTier(t) {
           placeholder="搜索怪物 / 掉落物…"
           aria-label="搜索怪物或掉落物"
         />
+        <div class="dg-views" role="tablist" aria-label="切换显示方式">
+          <button
+            type="button"
+            class="dg-chip"
+            :class="{ active: viewMode === 'graph' }"
+            @click="viewMode = 'graph'"
+          >连线图</button>
+          <button
+            type="button"
+            class="dg-chip"
+            :class="{ active: viewMode === 'table' }"
+            @click="viewMode = 'table'"
+          >表格</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="dg-quick">
+      <div class="dg-chips" role="tablist" aria-label="筛选掉落类别">
+        <button
+          v-for="c in catOptions"
+          :key="c"
+          type="button"
+          class="dg-chip dg-chip-sm"
+          :class="{ active: catFilter === c }"
+          @click="catFilter = c"
+        >{{ c === '全部' ? '全部掉落' : c }}</button>
+      </div>
+      <div class="dg-quick-actions">
+        <button type="button" class="dg-chip dg-chip-sm" :class="{ active: kindFilter === 'BOSS' }" @click="onlyBoss">只看 BOSS</button>
+        <button type="button" class="dg-chip dg-chip-sm" :class="{ active: catFilter === '材料' }" @click="onlyMaterials">只看材料</button>
+        <button type="button" class="dg-chip dg-chip-sm dg-reset" @click="resetFilters">重置筛选</button>
+        <a v-if="fixedTier == null" class="dg-link" href="#drop-lookup">全层级反查 ↓</a>
       </div>
     </div>
 
@@ -294,10 +364,36 @@ function selectTier(t) {
       <span><i class="dg-dot c-high"></i>≥ 10%</span>
       <span><i class="dg-dot c-mid"></i>1% ~ 10%</span>
       <span><i class="dg-dot c-low"></i>&lt; 1%</span>
-      <span class="dg-legend-note">线越粗表示掉率越高 · 悬停或点击节点高亮连线</span>
+      <span class="dg-legend-note">线越粗表示掉率越高 · BOSS 连线加粗 · 悬停或点击节点高亮</span>
     </div>
 
     <div v-if="!view.mobs.length" class="dg-empty">没有匹配的怪物或掉落物。</div>
+
+    <template v-else-if="viewMode === 'table'">
+      <div class="dg-table-wrap">
+        <table class="dg-table">
+          <thead>
+            <tr><th>怪物</th><th>掉落物</th><th>数量</th><th>概率</th></tr>
+          </thead>
+          <tbody v-for="m in view.mobs" :key="m.idx" class="dg-tbody">
+            <tr class="dg-tgroup">
+              <td colspan="4">
+                <strong>{{ m.name }}</strong>
+                <span class="dg-ttag" :class="kindClass(m.kind)">{{ m.kind }}</span>
+                <span class="dg-tstats">生命 {{ m.hp }} · 伤害 {{ m.dmg }} · 护甲 {{ m.armor }}</span>
+              </td>
+            </tr>
+            <tr v-for="(d, di) in m.drops" :key="di">
+              <td class="dg-tmon">{{ m.name }}</td>
+              <td>{{ d.name }} <span class="dg-tcat">{{ d.cat }}</span></td>
+              <td>×{{ d.amount }}</td>
+              <td><span class="dg-tpct" :class="chanceClass(d.chance)">{{ d.pct || pctText(d.chance) }}</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </template>
+
     <template v-else>
       <div class="dg-scroll">
         <svg
@@ -322,7 +418,7 @@ function selectTier(t) {
             :key="'edge' + i"
             :d="e.d"
             class="dg-edge"
-            :class="[e.cls, { active: isEdgeActive(e), dim: !!activeKey && !isEdgeActive(e) }]"
+            :class="[e.cls, { active: isEdgeActive(e), dim: !!activeKey && !isEdgeActive(e), 'edge-boss': e.isBoss }]"
             :stroke-width="e.sw"
             fill="none"
           />

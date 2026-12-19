@@ -10,32 +10,53 @@ const nav = [
     "link": "/maps/"
   },
   {
-    "text": "装备图鉴",
-    "link": "/equipment"
+    "text": "故事线",
+    "link": "/storyline"
   },
   {
-    "text": "升级路线",
-    "link": "/upgrade"
-  },
-  {
-    "text": "怪物",
-    "link": "/mobs"
-  },
-  {
-    "text": "BOSS",
-    "link": "/bosses"
-  },
-  {
-    "text": "抽奖",
-    "link": "/lottery"
-  },
-  {
-    "text": "机制",
-    "link": "/mechanics"
-  },
-  {
-    "text": "榜单",
+    "text": "图鉴",
     "items": [
+      {
+        "text": "装备图鉴",
+        "link": "/equipment"
+      },
+      {
+        "text": "升级路线",
+        "link": "/upgrade"
+      },
+      {
+        "text": "套装志",
+        "link": "/sets"
+      },
+      {
+        "text": "怪物图鉴",
+        "link": "/mobs"
+      },
+      {
+        "text": "材料速查",
+        "link": "/materials"
+      },
+      {
+        "text": "BOSS 图鉴",
+        "link": "/bosses"
+      }
+    ]
+  },
+  {
+    "text": "资料",
+    "items": [
+      {
+        "text": "冥界抽奖",
+        "link": "/lottery"
+      },
+      {
+        "text": "机制说明",
+        "link": "/mechanics"
+      },
+      {
+        "text": "常见问题",
+        "link": "/faq"
+      },
       {
         "text": "速通榜",
         "link": "/records"
@@ -45,10 +66,6 @@ const nav = [
         "link": "/progress"
       }
     ]
-  },
-  {
-    "text": "FAQ",
-    "link": "/faq"
   }
 ]
 const sidebar = [
@@ -64,12 +81,20 @@ const sidebar = [
         "link": "/maps/"
       },
       {
+        "text": "十二层故事线",
+        "link": "/storyline"
+      },
+      {
         "text": "装备图鉴",
         "link": "/equipment"
       },
       {
         "text": "升级路线",
         "link": "/upgrade"
+      },
+      {
+        "text": "套装志",
+        "link": "/sets"
       }
     ]
   },
@@ -81,8 +106,16 @@ const sidebar = [
         "link": "/mobs"
       },
       {
+        "text": "材料速查",
+        "link": "/materials"
+      },
+      {
         "text": "BOSS 图鉴",
         "link": "/bosses"
+      },
+      {
+        "text": "冥界抽奖",
+        "link": "/lottery"
       },
       {
         "text": "机制说明",

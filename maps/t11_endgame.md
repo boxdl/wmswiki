@@ -16,6 +16,15 @@ title: "终末 · 虚渊王座"
 
 到这里的人已经不需要路标了。你带着自己锻造的装备、攒下的材料和一路打下来的记忆站在王座前 —— 虚渊会收走一切，但收不走你亲手做出来的东西。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">虚渊王座</div><div class="atlas-text">悬在缓慢下沉的虚空里，四周漂着紫色碎片与熄灭的回响。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">无</div><div class="atlas-text">这里没有居民，只有被虚渊留下的影子偶尔从远处经过。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">结局早已写好</div><div class="atlas-text">传说虚渊会收走一切，却唯独带不走亲手锻造出来的东西。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">终末回响</div><div class="atlas-text">贴近耳边时能听见极轻的回声，像很多年前有人在这里说过一句话。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：终末 · 虚渊 · 王座
@@ -24,6 +33,7 @@ title: "终末 · 虚渊王座"
 - **S 评级基准**：420 秒
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[神域 · 诸神黄昏](/maps/t10_divine.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "终末 · 虚渊王座"
 | 虚渊精华 | 精炼品 | 熔炉工坊合成 | 碎片、残晶与回响凝成的虚渊精华 |
 | 虚渊王核 | 核心 | 本层 BOSS 必掉 | 虚渊王座最深处跳动的王核 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T11](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 虚渊之嗣
 
@@ -105,7 +115,14 @@ title: "终末 · 虚渊王座"
 | 靴子 | 虚渊之嗣靴子 | 护甲 +41 · 韧性 +17 · 攻击 +38 |
 | 武器 | 虚渊权杖 | 攻击 +720 · 攻速 +1.6 |
 
+### 套装志 · T11
+
+虚渊碎片与终末回响凝成十二层路线的最后一套装备。它像从虚空里裁下的一角，却仍然稳稳握在锻造者手里 —— 虚渊能收走很多，唯独收不走你亲手做出来的东西。
+
+> 完整套装列表与各层套装志见[套装志 · T11](/sets#t11)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T11](/mobs#t11) · [BOSS 图鉴](/bosses#T11)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T11](/mobs#t11) · [BOSS 图鉴](/bosses#T11) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

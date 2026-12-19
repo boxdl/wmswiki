@@ -16,6 +16,15 @@ title: "骷髅王座 · 冥界之门"
 
 击败骷髅王的人，可以带走一把通往「冥界抽奖」的钥匙。这是王座留给后来者的最后一点慷慨，也是亡灵们唯一没有收回的礼物。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">冥界之门</div><div class="atlas-text">没有风也没有日光，门后只有一条通往高处王座的长阶。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">守誓骑士</div><div class="atlas-text">王座下的骑士仍守着早已失效的命令，铠甲上凝着薄霜。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">冥河念名</div><div class="atlas-text">靠近冥河时，水声听久了像有人在反复念同一个名字。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">旧王冠</div><div class="atlas-text">王座旁散落着断裂的冠齿，金面上刻满了无人认得的铭文。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：冥界 · 王座 · 亡者
@@ -25,6 +34,7 @@ title: "骷髅王座 · 冥界之门"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[镇长府 · 深渊回廊](/maps/t6_mayor.md)
 - **下一站**：[亡者之地 · 不朽王座](/maps/t8_undying.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **相关玩法**：通关本层可获得抽奖钥匙，见[冥界抽奖](/lottery)。
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
@@ -95,7 +105,7 @@ title: "骷髅王座 · 冥界之门"
 | 冥界精华 | 精炼品 | 熔炉工坊合成 | 骨屑、残焰与甲片凝成的冥界精华 |
 | 冥王冠冕 | 核心 | 本层 BOSS 必掉 | 骷髅王座上取下的不死冠冕 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T7](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 冥界骑士
 
@@ -113,7 +123,14 @@ title: "骷髅王座 · 冥界之门"
 | 靴子 | 冥界骑士靴子 | 护甲 +24 · 韧性 +11 · 攻击 +20 |
 | 武器 | 轮回之刃 | 攻击 +117 · 攻速 +1.6 |
 
+### 套装志 · T7
+
+骷髅王座下骑士的甲式，以寒铁与冥界气息重铸。王座空了，甲胄却还记得列队的姿势；披上它，就像接过了一道早已失效却仍未散去的命令。
+
+> 完整套装列表与各层套装志见[套装志 · T7](/sets#t7)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T7](/mobs#t7) · [BOSS 图鉴](/bosses#T7)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T7](/mobs#t7) · [BOSS 图鉴](/bosses#T7) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

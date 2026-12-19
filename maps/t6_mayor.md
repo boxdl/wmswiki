@@ -16,6 +16,15 @@ title: "镇长府 · 深渊回廊"
 
 镇长本人待在最深处的书房里。他握着那枚血锈斑斑的印玺，仿佛只要它还在，整座府邸就仍然属于他。
 
+## 区域志
+
+<div class="atlas-grid">
+<div class="atlas-card"><div class="atlas-kind">地标</div><div class="atlas-title">长回廊</div><div class="atlas-text">铺着暗红长毯的回廊一眼望不到头，铜灯把影子拉得很长。</div></div>
+<div class="atlas-card"><div class="atlas-kind">居民</div><div class="atlas-title">总管</div><div class="atlas-text">始终站在回廊尽头，衣着一丝不苟，像在等一场迟到的晚宴。</div></div>
+<div class="atlas-card"><div class="atlas-kind">传闻</div><div class="atlas-title">画像的眼睛</div><div class="atlas-text">府邸里的家族画像都落了灰，每一双眼睛却像刚被人刮去。</div></div>
+<div class="atlas-card"><div class="atlas-kind">旧物</div><div class="atlas-title">血锈印玺</div><div class="atlas-text">印面沉甸甸的，锈色怎么擦都擦不干净。</div></div>
+</div>
+
 ## 区域概览
 
 - **区域主题**：府邸 · 机关 · 回廊
@@ -25,6 +34,7 @@ title: "镇长府 · 深渊回廊"
 - **评级方式**：按通关用时评定 S / A / B / C；奖励以游戏内实际为准。
 - **上一站**：[牧师塔 · 白烛镇](/maps/t5_priest.md)
 - **下一站**：[骷髅王座 · 冥界之门](/maps/t7_skeletonking.md)
+- **故事线**：[查看十二层故事线总览](/storyline)
 - **隐藏内容**：游戏内存在每局随机刷新的可探索内容，不影响主线推进；Wiki 不公开位置、关卡与触发方式。
 
 ## 入场条件
@@ -87,7 +97,7 @@ title: "镇长府 · 深渊回廊"
 | 府邸精华 | 精炼品 | 熔炉工坊合成 | 齿轮、爪石与钥匙凝成的府邸精华 |
 | 镇长印玺 | 核心 | 本层 BOSS 必掉 | 镇长府邸地窖里的血锈印玺 |
 
-> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；详见[装备图鉴](/equipment)与[升级路线](/upgrade)。
+> 原材料由本层小怪与精英掉落，精炼品在熔炉工坊用 2 + 2 + 2 合成，核心由本层 BOSS 必掉；掉落来源与概率见[材料速查 · T6](/materials)，配方见[装备图鉴](/equipment)与[升级路线](/upgrade)。
 
 ## 本层装备 · 深渊守卫
 
@@ -105,7 +115,14 @@ title: "镇长府 · 深渊回廊"
 | 靴子 | 深渊守卫靴子 | 护甲 +21 · 韧性 +9 · 攻击 +16 |
 | 武器 | 镇长之刃 | 攻击 +75 · 攻速 +1.6 |
 
+### 套装志 · T6
+
+照着镇长府旧日守卫的制式改制而成，铜灯、厚甲、长靴一应俱全。穿上它站在长回廊里，连自己的脚步声都像从很远的地方传回来。
+
+> 完整套装列表与各层套装志见[套装志 · T6](/sets#t6)。
+
 ## 相关页面
 
-- [副本图鉴](/maps/) · [怪物图鉴 · T6](/mobs#t6) · [BOSS 图鉴](/bosses#T6)
+- [副本图鉴](/maps/) · [十二层故事线](/storyline) · [套装志](/sets) · [材料速查](/materials)
+- [怪物图鉴 · T6](/mobs#t6) · [BOSS 图鉴](/bosses#T6) · [掉落全层级反查](/mobs#drop-lookup)
 - [装备图鉴](/equipment) · [升级路线](/upgrade) · [机制说明](/mechanics)

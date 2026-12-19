@@ -17,9 +17,13 @@ hero:
       link: /maps/
 features:
   - title: 副本概览
-    details: 13 张地图 · 12 层，查看层级、关卡数、S 基准与解锁条件。
+    details: 13 张地图 · 12 层，背景故事、区域志、BOSS、怪物、材料与套装一页看全。
     link: /maps/
     linkText: 查看副本
+  - title: 十二层故事线
+    details: 从灰烬旷野到虚渊王座，把 13 张地图的背景故事串成一条完整时间线。
+    link: /storyline
+    linkText: 查看故事线
   - title: 装备图鉴
     details: 套装、新手装备、特殊锻造、骷髅王套装与材料；悬停查看 Minecraft 风格 Tooltip。
     link: /equipment
@@ -28,10 +32,18 @@ features:
     details: T0→T11 层级锻造、铁匠之刃四段链、特殊锻造与骷髅王亡灵壁垒/亡灵复仇双路线。
     link: /upgrade
     linkText: 查看路线
+  - title: 套装志
+    details: 12 套层级装备的来历、寄语、合计属性与部件摘要，与副本背景互相呼应。
+    link: /sets
+    linkText: 查看套装志
   - title: 怪物图鉴
-    details: 小怪、精英与 BOSS 的生命、伤害、护甲，以及完整掉落物清单与掉落概率。
+    details: 小怪、精英与 BOSS 的属性，以及可交互掉落连线图、全层级反查与完整掉落概率。
     link: /mobs
     linkText: 查看怪物
+  - title: 材料速查
+    details: T2~T11 每层 5 个专属材料：哪些怪掉、概率多少、精炼配方、能锻什么装备。
+    link: /materials
+    linkText: 查材料
   - title: BOSS 图鉴
     details: 12 层 BOSS 的生命、基础伤害、护甲、技能类型与掉落概率。
     link: /bosses
