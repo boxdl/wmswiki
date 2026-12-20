@@ -73,7 +73,7 @@ features:
 <div class="map-card-title">序章 · 灰烬旷野 · 深处</div>
 <div class="map-card-desc">旷野之下，还有一层没被风吹散的灰。</div>
 <div class="map-card-meta">6 关 · S ≤ 220 秒 · 解锁 Lv.1</div>
-<div class="map-card-rec">速通：gaokeji555 · 527 秒</div>
+<div class="map-card-rec">速通：I_Love_Scratch · 373 秒</div>
 </a>
 <a class="map-card" href="/maps/klc.html">
 <div class="map-card-head"><span class="tier-badge">T1</span><span class="map-card-arrow">→</span></div>
